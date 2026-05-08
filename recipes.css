@@ -1,0 +1,14 @@
+body {background-color: bisque;
+}
+h1 {color: rgb(10, 10, 68);}
+h2 {color:rgb(10, 10, 68) ;}
+p {color: black;}
+p {font-family: 'Times New Roman', Times, serif;}
+
+
+.section1{
+    display: grid;
+    place-items: center;
+    width: 45;
+    height: 67;
+}
